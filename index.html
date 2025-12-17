@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Birthday Fun Card</title>
+
+<style>
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg,#ff9a9e,#fad0c4);
+    text-align:center;
+}
+.card{
+    background:white;
+    margin:20px;
+    padding:20px;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.3);
+}
+h1{color:#ff4081;}
+button{
+    padding:12px 18px;
+    margin:6px;
+    border:none;
+    border-radius:12px;
+    background:#ff4081;
+    color:white;
+    font-size:16px;
+}
+button:active{transform:scale(0.95);}
+img{
+    width:90px;
+    border-radius:12px;
+    margin:8px;
+}
+.result{
+    font-size:18px;
+    margin-top:10px;
+}
+</style>
+
+<script>
+function choose(value,id){
+    document.getElementById(id).innerHTML =
+    "🎉 You chose: <b>"+value+"</b>";
+}
+</script>
+</head>
+
+<body>
+
+<div class="card">
+<h1>🎂 Happy Birthday 🎉</h1>
+<p>Tap & play 😄</p>
+
+<h2>🎵 Favourite Song</h2>
+<button onclick="choose('tere bin','song')">tere bin </button>
+<button onclick="choose('tere bina jeena','song')">tere bina jeena</button>
+<button onclick="choose('For a reason','song')">For a reason</button>
+<div id="song" class="result"></div>
+
+<hr>
+
+<h2>🎨 Favourite Color</h2>
+<button onclick="choose('Red ❤️','color')">Red</button>
+<button onclick="choose('Blue 💙','color')">Blue</button>
+<button onclick="choose('Black 🖤','color')">Black</button>
+<div id="color" class="result"></div>
+
+<hr>
+
+<h2>🎬 Favourite Actor</h2>
+<img src="https://i.imgur.com/8RKXAIV.jpg" onclick="choose('Shah Rukh Khan','actor')">
+<img src="https://i.imgur.com/9XndJ5n.jpg" onclick="choose('Salman Khan','actor')">
+<img src="https://i.imgur.com/lFh6kNq.jpg" onclick="choose('Ranbir Kapoor','actor')">
+<div id="actor" class="result"></div>
+
+<p style="margin-top:20px;">💖 Have an amazing day 💖</p>
+</div>
+
+</body>
+</html>
